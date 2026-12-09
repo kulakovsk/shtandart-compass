@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-10",
+  "routes": [
+    {
+      "voyage_id": "voyage-01",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": 206,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-02",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": 206,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-03",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": null,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-04",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": 377,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-05",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": 377,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-06",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": null,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-07",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": null,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-08",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": null,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-09",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": 377,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-10",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": 377,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-11",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": 256,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-12",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": 221,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-13",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": 142,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    },
+    {
+      "voyage_id": "voyage-14",
+      "geometry_status": "unknown_unvalidated",
+      "waypoints": [],
+      "distance_nm": null,
+      "published_minimum_nm": 16,
+      "stops": [],
+      "stops_status": "unknown",
+      "duration_underway_hours": null,
+      "cumulative_distance_nm": null,
+      "position_interpolation": "unavailable_without_validated_geometry_and_timing",
+      "confidence": "low",
+      "sources": [
+        "https://shtandart.eu/sea.html?lang=ru",
+        "telegram:265",
+        "telegram:267"
+      ],
+      "assumptions": [
+        "Предполагаемые часы в расписании являются демонстрационными, не подтверждены.",
+        "Маршрут, время стоянок и фактическая скорость неизвестны."
+      ]
+    }
+  ]
+}

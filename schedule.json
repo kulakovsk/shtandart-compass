@@ -1,0 +1,467 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-10",
+  "status": "estimate_not_ais_not_navigation",
+  "source_checked": "https://shtandart.eu/sea.html?lang=ru",
+  "source_discrepancies": [
+    "Telegram 265: кольцевой поход 28 марта, сайт: 27 марта.",
+    "Telegram 265: Бодрум—Чанаккале до 20 июня; сайт и Telegram 267: до 19 июня.",
+    "Telegram 265: Чанаккале—Стамбул 21–27 июня; сайт и Telegram 267: 20–24 июня.",
+    "Telegram 265: Стамбул—Чёрное море—Стамбул 29 июня–5 июля; сайт и Telegram 267: 25 июня–1 июля."
+  ],
+  "maintenance": [
+    {
+      "place": "Alanya",
+      "start_date": "2026-11-03",
+      "end_date": "2026-12-24",
+      "end_approximate": true,
+      "status": "reported_started_then_planned_end",
+      "source": "telegram:269"
+    },
+    {
+      "place": "unknown",
+      "start_date": null,
+      "start_description": "mid-January 2027",
+      "end_date": "2027-02-10",
+      "end_approximate": true,
+      "status": "planned",
+      "source": "telegram:269"
+    }
+  ],
+  "voyages": [
+    {
+      "id": "voyage-01",
+      "boarding_date": "2026-12-27",
+      "disembarkation_date": "2027-01-03",
+      "origin": "Alanya",
+      "destination": "Bozburun",
+      "via": null,
+      "kind": "point_to_point",
+      "published_minimum_nm": 206,
+      "published_minimum_note": "shortest sea route as described by source",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2026-12-28",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-01-03",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-02",
+      "boarding_date": "2027-01-03",
+      "disembarkation_date": "2027-01-10",
+      "origin": "Bozburun",
+      "destination": "Alanya",
+      "via": null,
+      "kind": "point_to_point",
+      "published_minimum_nm": 206,
+      "published_minimum_note": "shortest sea route as described by source",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-01-04",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-01-10",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-03",
+      "boarding_date": "2027-02-14",
+      "disembarkation_date": "2027-02-20",
+      "origin": "Alanya",
+      "destination": "Alanya",
+      "via": null,
+      "kind": "round_trip",
+      "published_minimum_nm": null,
+      "published_minimum_note": "not published",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-02-15",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-02-20",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-04",
+      "boarding_date": "2027-02-21",
+      "disembarkation_date": "2027-02-28",
+      "origin": "Alanya",
+      "destination": "Alexandria",
+      "via": null,
+      "kind": "point_to_point",
+      "published_minimum_nm": 377,
+      "published_minimum_note": "shortest sea route as described by source",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-02-22",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-02-28",
+        "local_time": "18:00",
+        "timezone": "Africa/Cairo",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-05",
+      "boarding_date": "2027-03-03",
+      "disembarkation_date": "2027-03-11",
+      "origin": "Alexandria",
+      "destination": "Alanya",
+      "via": null,
+      "kind": "point_to_point",
+      "published_minimum_nm": 377,
+      "published_minimum_note": "shortest sea route as described by source",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-03-04",
+        "local_time": "09:00",
+        "timezone": "Africa/Cairo",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-03-11",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-06",
+      "boarding_date": "2027-03-27",
+      "disembarkation_date": "2027-04-03",
+      "origin": "Alanya",
+      "destination": "Alanya",
+      "via": null,
+      "kind": "round_trip",
+      "published_minimum_nm": null,
+      "published_minimum_note": "not published",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-03-28",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-04-03",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-07",
+      "boarding_date": "2027-04-05",
+      "disembarkation_date": "2027-04-11",
+      "origin": "Alanya",
+      "destination": "Alanya",
+      "via": null,
+      "kind": "round_trip",
+      "published_minimum_nm": null,
+      "published_minimum_note": "not published",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-04-06",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-04-11",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-08",
+      "boarding_date": "2027-05-01",
+      "disembarkation_date": "2027-05-09",
+      "origin": "Alanya",
+      "destination": "Alanya",
+      "via": null,
+      "kind": "round_trip",
+      "published_minimum_nm": null,
+      "published_minimum_note": "not published",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-05-02",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-05-09",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-09",
+      "boarding_date": "2027-05-15",
+      "disembarkation_date": "2027-05-24",
+      "origin": "Alanya",
+      "destination": "Alexandria",
+      "via": null,
+      "kind": "point_to_point",
+      "published_minimum_nm": 377,
+      "published_minimum_note": "shortest sea route as described by source",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-05-16",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-05-24",
+        "local_time": "18:00",
+        "timezone": "Africa/Cairo",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-10",
+      "boarding_date": "2027-05-26",
+      "disembarkation_date": "2027-06-03",
+      "origin": "Alexandria",
+      "destination": "Alanya",
+      "via": null,
+      "kind": "point_to_point",
+      "published_minimum_nm": 377,
+      "published_minimum_note": "shortest sea route as described by source",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-05-27",
+        "local_time": "09:00",
+        "timezone": "Africa/Cairo",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-06-03",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-11",
+      "boarding_date": "2027-06-06",
+      "disembarkation_date": "2027-06-12",
+      "origin": "Alanya",
+      "destination": "Bodrum",
+      "via": null,
+      "kind": "point_to_point",
+      "published_minimum_nm": 256,
+      "published_minimum_note": "shortest sea route as described by source",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-06-07",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-06-12",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-12",
+      "boarding_date": "2027-06-14",
+      "disembarkation_date": "2027-06-19",
+      "origin": "Bodrum",
+      "destination": "Canakkale",
+      "via": null,
+      "kind": "point_to_point",
+      "published_minimum_nm": 221,
+      "published_minimum_note": "shortest sea route as described by source",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-06-15",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-06-19",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-13",
+      "boarding_date": "2027-06-20",
+      "disembarkation_date": "2027-06-24",
+      "origin": "Canakkale",
+      "destination": "Istanbul",
+      "via": null,
+      "kind": "point_to_point",
+      "published_minimum_nm": 142,
+      "published_minimum_note": "shortest sea route as described by source",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-06-21",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-06-24",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    },
+    {
+      "id": "voyage-14",
+      "boarding_date": "2027-06-25",
+      "disembarkation_date": "2027-07-01",
+      "origin": "Istanbul",
+      "destination": "Istanbul",
+      "via": "Black Sea",
+      "kind": "round_trip",
+      "published_minimum_nm": 16,
+      "published_minimum_note": "published minimum, not a complete round-trip track",
+      "source": "https://shtandart.eu/sea.html?lang=ru",
+      "telegram_message_ids": [
+        265,
+        267
+      ],
+      "schedule_confidence": "medium",
+      "departure": {
+        "local_date": "2027-06-26",
+        "local_time": "09:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "arrival": {
+        "local_date": "2027-07-01",
+        "local_time": "18:00",
+        "timezone": "Europe/Istanbul",
+        "status": "illustrative_assumption"
+      },
+      "actual_departure": null,
+      "actual_arrival": null
+    }
+  ]
+}
