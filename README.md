@@ -1,6 +1,6 @@
 # Shtandart Compass
 
-A standalone static compass based on the supplied approved prototype. The target follows the supplied **fictional demonstration scenario**, not the vessel's position. This is not AIS or navigation. No server, account, analytics, coordinate transmission, or automatic schedule synchronization is used. Location is requested only after a click and kept in memory. A small set of cities is available as a manual alternative. Compass sensors are opt-in; when an absolute heading is unavailable the display remains north-up. True versus magnetic north depends on the device/browser sensor, so device calibration and platform testing remain necessary.
+A standalone static compass based on the supplied approved prototype. The target follows the supplied **fictional demonstration scenario**, not the vessel's position. This is not AIS or navigation. No server, account, analytics, coordinate transmission, or automatic schedule synchronization is used. The Find Shtandart button opens the compass and requests location and sensor access; location stays in memory. If location fails, a city picker appears. Compass sensors are opt-in; when an absolute heading is unavailable the display remains north-up. True versus magnetic north depends on the device/browser sensor, so device calibration and platform testing remain necessary.
 
 ## Run and deploy
 
