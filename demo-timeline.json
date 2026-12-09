@@ -1,13 +1,13 @@
 {
   "schema_version": "demo-1",
-  "coverage_start_utc": "2026-12-10T00:00:00.000Z",
+  "coverage_start_utc": "2026-12-09T22:30:00.000Z",
   "coverage_end_utc": null,
   "warning": "Continuous fictional scenario; not AIS and not navigation.",
   "interpolation": "For sailing, interpolate cumulative distance linearly over the phase, locate adjacent waypoints and interpolate latitude and longitude; for stop or assumed_stationary use position. Intervals are [start,end), null end is open-ended.",
   "phases": [
     {
       "type": "assumed_stationary",
-      "start_utc": "2026-12-10T00:00:00.000Z",
+      "start_utc": "2026-12-09T22:30:00.000Z",
       "end_utc": "2026-12-28T06:00:00.000Z",
       "position": {
         "lat": 36.5,
